@@ -6,6 +6,12 @@
 (function () {
   "use strict";
 
+  // Keep old portfolio links shareable without changing offline files or an LMS embed.
+  if (location.hostname === "jamreichen.github.io" &&
+      location.pathname.startsWith("/Spoof_Detective/dist/") && location.pathname.endsWith(".html")) {
+    history.replaceState(history.state, "", location.pathname.slice(0, -5) + location.search + location.hash);
+  }
+
   const DATA = window.SPOOF_DETECTIVE_DATA;
   const ROOT_ID = "spoof-detective-embed";
   const STORAGE_KEY = "spoof_detective_state";
