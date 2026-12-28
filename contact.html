@@ -10,20 +10,20 @@
 
   <meta
     name="description"
-    content="Connect with Jamie Reichenberger about curriculum strategy, instructional design, AI, EdTech, and leadership opportunities."
+    content="Connect with Jamie Reichenberger, M.S. for curriculum development, instructional design, technical product, software engineering, and creative technology opportunities."
   >
 
   <!-- Open Graph -->
-<meta property="og:title" content="Jamie Reichenberger | Senior Curriculum Director & Strategist">
-<meta property="og:description" content="Portfolio showcasing curriculum strategy, instructional design, AI, and educational technology leadership.">
+<meta property="og:title" content="Jamie Reichenberger | Curriculum Developer | Technical Product | Creative Technology">
+<meta property="og:description" content="Curriculum development, instructional design, technical product, creative technology, and interactive learning work by Jamie Reichenberger.">
 <meta property="og:image" content="https://jamreichen.github.io/Assets/web_preview.png">
 <meta property="og:url" content="https://jamreichen.github.io">
 <meta property="og:type" content="website">
 
 <!-- Twitter/X -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Jamie Reichenberger | Senior Curriculum Director & Strategist">
-<meta name="twitter:description" content="Portfolio showcasing curriculum strategy, instructional design, AI, and educational technology leadership.">
+<meta name="twitter:title" content="Jamie Reichenberger | Curriculum Developer | Technical Product | Creative Technology">
+<meta name="twitter:description" content="Curriculum development, instructional design, technical product, creative technology, and interactive learning work by Jamie Reichenberger.">
 <meta name="twitter:image" content="https://jamreichen.github.io/Assets/web_preview.png">
 
   <title>Contact | Jamie Reichenberger</title>
@@ -38,9 +38,10 @@
 
 <link rel="stylesheet" href="css/styles.css">
  <link rel="stylesheet" href="css/site-header.css">
+  <link rel="stylesheet" href="css/portfolio-refresh.css">
+  <script src="js/site-header.js" defer></script>
 </head>
 
-<body>
 <body data-nav-page="contact">
   <div class="site-shell">
     <header class="site-header" id="siteHeader">
@@ -52,17 +53,16 @@
         >
         <div class="brand-copy">
           <strong>Jamie Reichenberger</strong>
-          <span>Senior Curriculum Director &amp; AI Learning Strategist</span>
+          <span>Curriculum, Product &amp; Creative Technology</span>
         </div>
       </a>
 
       <nav class="nav" id="primaryNav" aria-label="Primary navigation">
+        <a data-nav="case-studies" href="index.html#projects">Work</a>
         <a data-nav="about" href="index.html#about">About</a>
-        <a data-nav="case-studies" href="index.html#projects">Case Studies</a>
-        <a data-nav="cybersecurity" href="cybersecurity_curriculum_design.html">Cybersecurity Study</a>
         <a data-nav="experience" href="index.html#case-studies">Experience</a>
         <a data-nav="approach" href="index.html#approach">Approach</a>
-        <a data-nav="capabilities" href="index.html#skills">Capabilities</a>
+        <a data-nav="capabilities" href="index.html#skills">Skills</a>
         <a data-nav="contact" href="contact.html">Contact</a>
       </nav>
 
@@ -98,23 +98,17 @@
           Contact
         </p>
 
-        <h1 id="contact-heading">
-          Let’s create something
-          <em>worth building.</em>
-        </h1>
+        <h1 id="contact-heading">Let&#39;s build something <em>people can use.</em></h1>
 
         <p class="contact-summary">
-          I work with organizations building thoughtful learning experiences,
-          scalable curriculum systems, and practical AI-enabled education
-          solutions.
+          I am interested in roles where curriculum, instructional design, technical product, and creative technology come together. I enjoy both designing the experience and building the tools that make it possible.
         </p>
 
         <div class="contact-availability">
           <span class="availability-indicator" aria-hidden="true"></span>
 
           <span>
-            Available for select consulting, collaboration, speaking,
-            and leadership opportunities.
+            Open to remote and Greater Seattle Area roles, including full-time, part-time, and consulting opportunities.
           </span>
         </div>
 
@@ -191,6 +185,7 @@
         >
           upwardcreativeinfo@gmail.com
         </a>
+        <a class="contact-email-address" href="https://www.linkedin.com/in/jamiereichenberger/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn &nearr;</a>
 
       </div>
 
@@ -209,30 +204,17 @@
 
         <article class="contact-focus-item">
           <span>01</span>
-          <h3>Curriculum Strategy</h3>
-          <p>
-            Program architecture, competency mapping, assessments,
-            and scalable curriculum systems.
-          </p>
-        </article>
+          <h3>Curriculum Development</h3><p>Technical content, scope and sequence, lesson design, assessments, and standards alignment.</p></article>
 
         <article class="contact-focus-item">
           <span>02</span>
-          <h3>AI &amp; EdTech</h3>
-          <p>
-            Practical AI workflows, learning technology strategy,
-            and educational product development.
-          </p>
-        </article>
+          <h3>Instructional Design</h3><p>Learning objectives, scenario-based experiences, accessible learning design, and evaluation.</p></article>
 
         <article class="contact-focus-item">
           <span>03</span>
-          <h3>Leadership</h3>
-          <p>
-            Instructional leadership, program launches, team alignment,
-            and organizational transformation.
-          </p>
-        </article>
+          <h3>Technical Product</h3><p>User research, prototyping, web development, analytics, and digital workflows.</p></article>
+
+        <article class="contact-focus-item"><span>04</span><h3>Creative Technology</h3><p>Interactive simulations, game-based learning, real-time 3D, and applied AI prototypes.</p></article>
 
       </div>
 
@@ -251,55 +233,7 @@
     </a>
 
   </footer>
-<script>
-  document.addEventListener("DOMContentLoaded", () => {
-    const menuToggle = document.querySelector(".menu-toggle");
-    const navigation = document.querySelector(".nav");
+  </div>
 
-    if (!menuToggle || !navigation) return;
-
-    const closeMenu = () => {
-      navigation.classList.remove("is-open");
-      menuToggle.setAttribute("aria-expanded", "false");
-      menuToggle.setAttribute("aria-label", "Open menu");
-    };
-
-    menuToggle.addEventListener("click", () => {
-      const isOpen = navigation.classList.toggle("is-open");
-
-      menuToggle.setAttribute("aria-expanded", String(isOpen));
-      menuToggle.setAttribute(
-        "aria-label",
-        isOpen ? "Close menu" : "Open menu"
-      );
-    });
-
-    navigation.querySelectorAll("a").forEach((link) => {
-      link.addEventListener("click", closeMenu);
-    });
-
-    document.addEventListener("click", (event) => {
-      if (
-        navigation.classList.contains("is-open") &&
-        !navigation.contains(event.target) &&
-        !menuToggle.contains(event.target)
-      ) {
-        closeMenu();
-      }
-    });
-
-    window.addEventListener("resize", () => {
-      if (window.innerWidth > 1180) {
-        closeMenu();
-      }
-    });
-
-    document.addEventListener("keydown", (event) => {
-      if (event.key === "Escape") {
-        closeMenu();
-      }
-    });
-  });
-</script>
 </body>
 </html>

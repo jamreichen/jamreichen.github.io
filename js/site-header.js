@@ -48,8 +48,8 @@
   const updateActiveLink = () => {
     const page = document.body.dataset.navPage || "";
     const key = page === "home"
-      ? (homeHashMap[window.location.hash] || "about")
-      : page;
+      ? (homeHashMap[window.location.hash] || "case-studies")
+      : (page === "cybersecurity" ? "case-studies" : page);
 
     navigation.querySelectorAll("a[data-nav]").forEach((link) => {
       const active = link.dataset.nav === key;

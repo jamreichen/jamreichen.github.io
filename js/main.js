@@ -709,7 +709,7 @@
     function updateCloseButton() {
       activeCaseStudy = [...caseStudies].find((caseStudy) => caseStudy.open);
 
-      closeButton.classList.toggle(
+      closeButton?.classList.toggle(
         "is-visible",
         Boolean(activeCaseStudy)
       );
@@ -729,7 +729,7 @@
       });
     });
 
-    closeButton.addEventListener("click", () => {
+    closeButton?.addEventListener("click", () => {
       if (!activeCaseStudy) return;
 
       const caseStudyToClose = activeCaseStudy;
