@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<title>Client work demos · Jamie Reichenberger</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f7f4ee;color:#18363b;font:16px/1.5 Arial,sans-serif}header,main{width:min(1140px,90%);margin:auto}header,.bar{display:flex;align-items:center;gap:12px}header{padding:22px 0;border-bottom:1px solid #18363b30;justify-content:space-between}a{color:inherit;text-decoration:none;font-weight:bold}header a{font: bold 21px Georgia}small,label{font-size:12px;font-weight:bold;letter-spacing:.11em;text-transform:uppercase;color:#51686a}form{margin:clamp(42px,12vh,160px) auto;width:min(100%,460px);background:#fffdf8;padding:clamp(24px,4vw,44px);border:1px solid #18363b24;border-radius:20px;box-shadow:0 20px 55px #18363b10}h1{font:normal clamp(33px,5vw,56px)/1.1 Georgia;margin:14px 0 28px;letter-spacing:-.04em}form h1{font-size:38px}button,input,select{font:inherit;color:inherit;border:1px solid #18363b45;background:#fffdf8;padding:12px 16px;border-radius:9px;min-width:0}button,select{cursor:pointer}button:hover{border-color:#bb5324;background:#fff4e9}form button,form input{width:100%;margin-top:8px}form button{background:#164a50;color:white;font-weight:bold;margin-top:18px}form button:hover{background:#10383d}svg{display:block;margin-bottom:24px;color:#b05325}p{color:#51686a}form p{margin:12px 0 0;color:#993c19}#library{padding:48px 0}.bar{flex-wrap:wrap}#query{flex:1;min-width:200px}#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr));gap:14px}#grid button{text-align:left;padding:22px;display:flex;flex-direction:column;gap:14px}strong{font:24px/1.18 Georgia}#grid span{color:#a4431a;font-weight:bold;font-size:14px;margin-top:auto}#player{position:fixed;inset:0;background:white;display:flex;flex-direction:column}#player .bar{padding:8px 14px;background:#10383d;color:white}#player button{color:#10383d;padding:7px 12px}#caption{flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}iframe{width:100%;border:none;flex:1} [hidden]{display:none!important}
+</style></head><body>
+<header><a href="/">Jamie Reichenberger</a><button id="lock" hidden>Lock gallery</button></header>
+<main>
+<form id="gate">
+<svg width="42" height="42" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="6" y="17" width="28" height="20" rx="5"/><path d="M12 17V11a8 8 0 0116 0v6M20 24v6"/></svg>
+<small>Private portfolio</small><h1>Client work demos</h1>
+<label for="password">Password</label><input type="password" id="password" required autocomplete="current-password">
+<button>Unlock gallery &nbsp; →</button><p id="error" role="alert"></p></form>
+<section hidden id="library"><small>Interactive learning</small><h1>Client work demos</h1>
+<div class="bar"><input id="query" type="search" placeholder="Search demos" aria-label="Search demos"><select aria-label="Category" id="subject"><option value="">All categories</option></select></div>
+<p id="count" aria-live="polite"></p><div id="grid"></div></section>
+<section hidden id="player"><div class="bar"><button id="back">← Gallery</button><b id="caption"></b><button id="exit">Lock</button></div></section>
+</main><script src="gallery.js"></script></body></html>
